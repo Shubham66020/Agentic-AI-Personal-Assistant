@@ -1,0 +1,15 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+tiktoken>=0.7.0
+langchain>=0.2.10
+langchain-community>=0.2.10
+langchain-openai>=0.1.22
+faiss-cpu>=1.8.0
+langchain-pinecone>=0.1.1
+pinecone-client>=5.0.0
+numpy>=1.26.0
+requests>=2.32.0
+streamlit>=1.36.0
+tavily-python>=0.3.3
